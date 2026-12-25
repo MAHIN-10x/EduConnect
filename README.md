@@ -15,8 +15,8 @@ CSE 3100 Project Proposal, Department of CSE, Ahsanullah University of Science a
 | Role | Responsibilities |
 | ----- | ----- |
 | Front-end Developer – Sadia Islam Irina | Build the user interface with React.js, Tailwind CSS, and shadcn/ui; Ensure a responsive, accessible design; Integrate the front-end with back-end APIs and Recharts analytics |
-| Back-end Developer – MD. Mushfiqur Rahman Mahin | Set up the Laravel REST API and PostgreSQL database; Handle JWT auth, RBAC, volunteer verification, notifications, and transactional logic; Deploy and manage back-end configuration |
-| Lead / Database – Mushfiqur Rahman Rishad | Design and maintain the normalized PostgreSQL schema and ERD; Manage issues, milestones, and scrum tracking; Assist with front-end and back-end integration as needed |
+| Lead / Back-end Developer – MD. Mushfiqur Rahman Mahin | Set up the Laravel REST API and PostgreSQL database; Handle JWT auth, RBAC, volunteer verification, notifications, and transactional logic; Deploy and manage back-end configuration |
+| Database – Mushfiqur Rahman Rishad | Design and maintain the normalized PostgreSQL schema and ERD; Manage issues, milestones, and scrum tracking; Assist with front-end and back-end integration as needed |
 
 ## Project Overview
 
